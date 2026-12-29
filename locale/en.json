@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Session purge",
+    "description": "Adds a red \"Delete permanently\" row to the sidebar session context menu. The first click arms the row; a second click in the same menu deletes that session and all of its descendants (subagents, side conversations) immediately and irreversibly: stored history is removed, nothing is archived. A running session is asked to stop first; a timeout or another process holding the session refuses the deletion. Removing the plugin removes the row.",
+    "detail": "docs/DETAIL.md"
+  }
+}
