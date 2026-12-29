@@ -1,0 +1,23 @@
+<svg width="640" height="360" viewBox="0 0 640 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="48" y="48" width="180" height="264" rx="12" stroke="#6e7681" stroke-width="2" fill="#8b919b" fill-opacity="0.25"/>
+  <rect x="64" y="72" width="148" height="10" rx="5" fill="#6e7681" fill-opacity="0.55"/>
+  <rect x="64" y="100" width="132" height="10" rx="5" fill="#6e7681" fill-opacity="0.35"/>
+  <rect x="64" y="128" width="140" height="10" rx="5" fill="#6e7681" fill-opacity="0.55"/>
+  <rect x="64" y="156" width="120" height="10" rx="5" fill="#6e7681" fill-opacity="0.35"/>
+  <rect x="210" y="132" width="200" height="150" rx="10" stroke="#6e7681" stroke-width="2" fill="#8b919b" fill-opacity="0.35"/>
+  <rect x="224" y="146" width="172" height="26" rx="6" fill="#6e7681" fill-opacity="0.4"/>
+  <rect x="224" y="180" width="172" height="26" rx="6" fill="#6e7681" fill-opacity="0.4"/>
+  <rect x="224" y="214" width="172" height="34" rx="6" fill="#c2494b"/>
+  <path d="M240 224h28" stroke="#f2f3f5" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M241.5 229.5l1.1 9.3a2.6 2.6 0 0 0 2.6 2.3h4a2.6 2.6 0 0 0 2.6-2.3l1.1-9.3" stroke="#f2f3f5" stroke-width="2" stroke-linecap="round"/>
+  <rect x="288" y="224" width="84" height="9" rx="4.5" fill="#f2f3f5" fill-opacity="0.85"/>
+  <path d="M410 258l14 34 5-13 13-4-32-17z" fill="#3d434b" stroke="#f2f3f5" stroke-width="1.5"/>
+  <path d="M330 60a26 26 0 0 1 26 26v22a26 26 0 0 1-26 26h-22l-18 16v-16h-4a26 26 0 0 1-26-26V86a26 26 0 0 1 26-26h44z" stroke="#6e7681" stroke-width="2.5" stroke-linejoin="round" fill="#8b919b" fill-opacity="0.2"/>
+  <path d="M306 84h34" stroke="#c2494b" stroke-width="3" stroke-linecap="round"/>
+  <path d="M308 90l1.8 17.4a3.4 3.4 0 0 0 3.4 3h9.6a3.4 3.4 0 0 0 3.4-3L328 90" stroke="#c2494b" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M312 74h18" stroke="#c2494b" stroke-width="2.5" stroke-linecap="round" opacity="0.55"/>
+  <circle cx="470" cy="180" r="4" fill="#c2494b"/>
+  <circle cx="492" cy="196" r="3" fill="#c2494b" fill-opacity="0.7"/>
+  <circle cx="512" cy="214" r="2.5" fill="#c2494b" fill-opacity="0.45"/>
+  <circle cx="528" cy="234" r="2" fill="#c2494b" fill-opacity="0.25"/>
+</svg>
